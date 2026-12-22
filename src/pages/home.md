@@ -5,7 +5,7 @@ date: 2020-08-03T16:20:00.000Z
 permalink: /
 about:
   title: Age-Related Cycle Sport For All
-  subtitle: Supporting Grassroots Cycle Racing for 35 Years
+  subtitle: Supporting Grassroots Cycle Racing for 45 Years
   body: >
     TLI Cycling is a voluntary sports organisation, supporting cycling clubs in the UK, the Channel Islands and the Isle of Man, to organise competitive cycling events for all ages, entrants racing against others in their peer group. It is run by unpaid volunteer members, any surplus being used to maintain, improve and develop TLI Cycling’s activities.
 
@@ -28,7 +28,7 @@ membership:
   title: TLI Cycling Membership
   subtitle:
   body: >
-    Membership of TLI Cycling is available to everybody aged 6 years and over. The cost is £15 for those aged 6 - 16 years, £25 for those aged 16 and over and £5 for Associcate membership (Non racing).
+    Membership of TLI Cycling is available to everybody aged 6 years and over. The cost is £20 for those aged 6 - 16 years, £30 for those aged 16 and over and £10 for Associcate membership (Non racing).
   button:
     link: /membership/
     text: TLI Cycling Membership
