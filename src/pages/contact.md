@@ -58,7 +58,6 @@ articleLayout: textonly
     <p>Cyber Security</p>
     <a href="mailto:theflyingscotsman_206@hotmail.com">Email Gordon</a>
   </div>
-  </div>
   
   <div class="tile">
     <h2 class="subtitle">Mike Bell</h2>
