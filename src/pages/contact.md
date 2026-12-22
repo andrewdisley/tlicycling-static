@@ -51,7 +51,6 @@ articleLayout: textonly
     <p>Asset and Procurement</p>
     <a href="mailto:keith.fignon@gmail.com">Email Keith</a>
   </div>
-  </div>
   
   <div class="tile">
     <h2 class="subtitle">Gordon Wallace</h2>
