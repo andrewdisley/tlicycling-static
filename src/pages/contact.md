@@ -59,5 +59,12 @@ articleLayout: textonly
     <a href="mailto:theflyingscotsman_206@hotmail.com">Email Gordon</a>
   </div>
   </div>
+  
+  <div class="tile">
+    <h2 class="subtitle">Mike Bell</h2>
+    <p>Sports Editor/Information Officer</p>
+    <a href="mailto:michaelbell1965@hotmail.com">Email Michael</a>
+  </div>
+  </div>
 
 </div>
