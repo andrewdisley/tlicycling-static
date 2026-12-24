@@ -25,7 +25,6 @@ articleLayout: textonly
 * [Police Notification PDF](/u/TLICycling_Police-Notification-2027_V1.pdf){download}
 * [Insurance Cover Note PDF](/u/TLICycling_2027-TWIMC-Letter-TLI-Cycling.pdf){download}
 * [Event Return Form PDF](/u/TLICycling_Event-Returns-Form_2027_V1.pdf){download}
-* [TLI Cycling Event Promoting Clubs](/organising-clubs-teams/)
 
 ## Other
 
