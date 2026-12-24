@@ -51,12 +51,17 @@ articleLayout: textonly
     <p>Asset and Procurement</p>
     <a href="mailto:keith.fignon@gmail.com">Email Keith</a>
   </div>
-  </div>
   
   <div class="tile">
     <h2 class="subtitle">Gordon Wallace</h2>
     <p>Cyber Security</p>
     <a href="mailto:theflyingscotsman_206@hotmail.com">Email Gordon</a>
+  </div>
+  
+  <div class="tile">
+    <h2 class="subtitle">Mike Bell</h2>
+    <p>Sports Editor/Information Officer</p>
+    <a href="mailto:michaelbell1965@hotmail.com">Email Michael</a>
   </div>
   </div>
 
