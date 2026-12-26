@@ -21,7 +21,8 @@ articleLayout: textonly
 * [Event Promoters Pack 2027 PDF](/u/TLICycling_Event-Promoters-Pack-2027_V1.pdf){download}
 * [Event Risk Assessment PDF](/u/TLICycling_Risk-Assessment.pdf){download}
 * [Rider-HQ list your Event PDF](/u/TLICycling_Rider-HQ-list-a-Event.pdf){download}
-* [Standard Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet.pdf){download}
+* [Standard Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet_Porttrait.pdf){download}
+* [Standard Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet_Landscape.pdf){download}
 * [Police Notification PDF](/u/TLICycling_Police-Notification-2027_V1.pdf){download}
 * [Insurance Cover Note PDF](/u/TLICycling_2027-TWIMC-Letter-TLI-Cycling.pdf){download}
 * [Event Return Form PDF](/u/TLICycling_Event-Returns-Form_2027_V1.pdf){download}
