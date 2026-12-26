@@ -22,7 +22,7 @@ articleLayout: textonly
 * [Event Risk Assessment PDF](/u/TLICycling_Risk-Assessment.pdf){download}
 * [Rider-HQ list your Event PDF](/u/TLICycling_Rider-HQ-list-a-Event.pdf){download}
 * [Standard Portrait_Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet_Porttrait.pdf){download}
-* [Standard Lanmdscape_Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet_Landscape.pdf){download}
+* [Standard Landscape_Registration Sheet PDF](/u/TLICycling_Standard-Registration-Sheet_Landscape.pdf){download}
 * [Police Notification PDF](/u/TLICycling_Police-Notification-2027_V1.pdf){download}
 * [Insurance Cover Note PDF](/u/TLICycling_2027-TWIMC-Letter-TLI-Cycling.pdf){download}
 * [Event Return Form PDF](/u/TLICycling_Event-Returns-Form_2027_V1.pdf){download}
